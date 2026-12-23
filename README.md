@@ -10,6 +10,10 @@ the risky parts of a diff to a strong model, so reviews stay fast and cheap.
 [Deploy your own](docs/HOSTING.md) ·
 ![CI](https://github.com/Viratgupta13/sentinel/actions/workflows/ci.yml/badge.svg)
 
+[![Watch the Sentinel video (57 seconds, with sound)](docs/media/video-cover.jpg)](https://cdn.jsdelivr.net/gh/Viratgupta13/sentinel@main/docs/media/video.mp4)
+
+*Click to watch: Sentinel in 57 seconds, with sound.*
+
 ![Sentinel dashboard: radar of reviewed PRs, review activity, open findings](docs/media/home-demo.gif)
 
 ## What it does
